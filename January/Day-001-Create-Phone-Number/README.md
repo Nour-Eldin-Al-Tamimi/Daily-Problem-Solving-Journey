@@ -1,7 +1,7 @@
 # Day 001 - Create Phone Number
 
 - **Date:** January 1, 2027
-- **Platform:** Daily Coding
+- **Platform:** Daily Coding | https://daily-coding.dev/challenge
 - **Difficulty:** Easy
 - **Language:** C#
 - **Topics:** Strings, Arrays, Loops, Substring
@@ -38,3 +38,4 @@ The output is compared character by character, so formatting matters, including 
 ## Solution
 
 See `Program.cs`.
+https://daily-coding.dev/challenge
